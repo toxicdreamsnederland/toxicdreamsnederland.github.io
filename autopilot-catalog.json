@@ -1,0 +1,93 @@
+{
+  "generatedAt": "2026-12-06T02:31:02.712Z",
+  "publisher": "DynoNode (Toxic Dreams · CoC 74716344)",
+  "mcpEndpoint": "https://pay.dynonode.com/mcp",
+  "officialMcpRegistry": [
+    "io.github.toxicdreamsnederland/dynonode-mcp",
+    "io.github.toxicdreamsnederland/sqlpulse-mcp",
+    "io.github.toxicdreamsnederland/dynonode-compliance-mcp",
+    "io.github.toxicdreamsnederland/dynonode-guard"
+  ],
+  "verifiedGuides": [
+    {
+      "daylight_zone": "Z4_AMERICAS_QUEBEC_LATAM",
+      "target_host": "revenueguard.dynonode.com",
+      "guide_url": "https://revenueguard.dynonode.com/guides/reducing-revenue-loss-from-soft-404s-in-affiliate-marketing.html",
+      "target_lang": "en",
+      "maker_family": "cloudflare_openrouter_bridge",
+      "reviewer_family": "alibaba_qwen",
+      "jury_score": 88,
+      "created_at": "2026-12-06T02:30:36.969209+00:00"
+    },
+    {
+      "daylight_zone": "Z4_AMERICAS_QUEBEC_LATAM",
+      "target_host": "wcag.dynonode.com",
+      "guide_url": "https://wcag.dynonode.com/guides/es-wcag-2-2-aa-audit-sentinel.html",
+      "target_lang": "es",
+      "maker_family": "groq_oss",
+      "reviewer_family": "alibaba_qwen",
+      "jury_score": 94,
+      "created_at": "2026-12-06T02:30:18.403345+00:00"
+    },
+    {
+      "daylight_zone": "Z3_EU_UK_CH_CARIB",
+      "target_host": "wcag.dynonode.com",
+      "guide_url": "https://wcag.dynonode.com/guides/nl-nl-wcag-2-2-aa-webshop-audit-dynonode.html",
+      "target_lang": "nl",
+      "maker_family": "groq_oss",
+      "reviewer_family": "alibaba_qwen",
+      "jury_score": 94,
+      "created_at": "2026-12-06T02:30:11.197501+00:00"
+    },
+    {
+      "daylight_zone": "Z3_EU_UK_CH_CARIB",
+      "target_host": "wcag.dynonode.com",
+      "guide_url": "https://wcag.dynonode.com/guides/france-belgique-suisse-romande-wcag-2-2-aa-batch-audit.html",
+      "target_lang": "fr",
+      "maker_family": "groq_oss",
+      "reviewer_family": "alibaba_qwen",
+      "jury_score": 88,
+      "created_at": "2026-12-06T02:30:03.104849+00:00"
+    },
+    {
+      "daylight_zone": "Z3_EU_UK_CH_CARIB",
+      "target_host": "wcag.dynonode.com",
+      "guide_url": "https://wcag.dynonode.com/guides/de-de-wcag-2-2-aa-batch-audit.html",
+      "target_lang": "de",
+      "maker_family": "groq_oss",
+      "reviewer_family": "alibaba_qwen",
+      "jury_score": 94,
+      "created_at": "2026-12-06T02:29:55.439689+00:00"
+    },
+    {
+      "daylight_zone": "Z2_ASEAN_GULF_LEVANT",
+      "target_host": "sqlpulse.dynonode.com",
+      "guide_url": "https://sqlpulse.dynonode.com/guides/global-engineering-postgresql-index-concurrently-ci-cd.html",
+      "target_lang": "en",
+      "maker_family": "groq_oss",
+      "reviewer_family": "alibaba_qwen",
+      "jury_score": 88,
+      "created_at": "2026-12-06T02:29:47.032167+00:00"
+    },
+    {
+      "daylight_zone": "Z2_ASEAN_GULF_LEVANT",
+      "target_host": "aiact.dynonode.com",
+      "guide_url": "https://aiact.dynonode.com/guides/singapore-israel-uae-eu-ai-act-conformity-sentinel.html",
+      "target_lang": "en",
+      "maker_family": "groq_oss",
+      "reviewer_family": "alibaba_qwen",
+      "jury_score": 88,
+      "created_at": "2026-12-06T02:29:37.837465+00:00"
+    },
+    {
+      "daylight_zone": "Z1_APAC_OCEANIA",
+      "target_host": "wcag.dynonode.com",
+      "guide_url": "https://wcag.dynonode.com/guides/australia-new-zealand-wcag-2-2-aa-batch-audit.html",
+      "target_lang": "en",
+      "maker_family": "groq_oss",
+      "reviewer_family": "alibaba_qwen",
+      "jury_score": 94,
+      "created_at": "2026-12-06T02:02:20.106257+00:00"
+    }
+  ]
+}
