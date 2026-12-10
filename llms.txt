@@ -1,8 +1,30 @@
-# DynoNode Open-Source & MCP Hub (toxicdreamsnederland.github.io)
-> Official GitHub satellite index for DynoNode (https://www.dynonode.com | https://www.dynonode.nl).
+# DynoNode Open Engineering & Compliance Ecosystem
+> Operated by Toxic Dreams (d/b/a DynoNode, KvK 74716344, VAT NL002407479B40)
 
-- Remote Commerce & Site Readiness MCP: https://www.dynonode.com/mcp
-- Remote WCAG 2.2 AA & EU AI Act MCP: https://wcag.dynonode.com/mcp
-- Full Pricing & Direct Stripe Checkout: https://www.dynonode.com/prijzen.html
-- 2026 TCO Comparisons: https://www.dynonode.com/vs/
-- Engineering Guides: https://www.dynonode.com/blog/
+## Certified Apify PPE Actors (Git Repositories)
+- affiliate-revenue-leak-scanner: https://github.com/toxicdreamsnederland/apify-broken-link-affiliate-guard (PPE: link-audited $0.015)
+- b2b-ai-act-dns-trust-auditor: https://github.com/toxicdreamsnederland/apify-b2b-ai-act-dns-trust-auditor (PPE: domain-audited $0.040)
+- eaa-wcag-accessibility-auditor: https://github.com/toxicdreamsnederland/apify-wcag-eaa-auditor (PPE: url-audited $0.030)
+- eu-omnibus-withdrawal-checkout-auditor: https://github.com/toxicdreamsnederland/apify-eu-omnibus-withdrawal-auditor (PPE: store-compliance-audited $0.035)
+- mcp-llms-txt-ai-readiness-auditor: https://github.com/toxicdreamsnederland/apify-mcp-llms-txt-auditor (PPE: domain-ai-readiness-audited $0.025)
+
+## Fail-Closed RapidAPI Endpoints & MCP Servers
+- Remote MCP Hub: https://www.dynonode.com/mcp
+- SQLPulse MCP & REST: https://sqlpulse.dynonode.com/ (POST /api/v1/analyze)
+- EU AI Act Classifier & REST: https://aiact.dynonode.com/ (POST /api/v1/calculate)
+- WCAG & EAA Auditor & REST: https://wcag.dynonode.com/ (POST /api/scan)
+
+## 13 Live DynoNode Ventures
+- https://revenueguard.dynonode.com/
+- https://tokenledger.dynonode.com/
+- https://sqlpulse.dynonode.com/
+- https://supalaunch.dynonode.com/
+- https://aiact.dynonode.com/
+- https://vericart.dynonode.com/
+- https://radar.dynonode.com/
+- https://wcag.dynonode.com/
+- https://voltterra.dynonode.com/
+- https://churnsentinel.dynonode.com/
+- https://stackverdict.dynonode.com/
+- https://shipwithcode.dynonode.com/
+- https://studio.dynonode.com/
