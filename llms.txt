@@ -7,6 +7,7 @@
 - eaa-wcag-accessibility-auditor: https://github.com/toxicdreamsnederland/apify-wcag-eaa-auditor (PPE: url-audited $0.030)
 - eu-omnibus-withdrawal-checkout-auditor: https://github.com/toxicdreamsnederland/apify-eu-omnibus-withdrawal-auditor (PPE: store-compliance-audited $0.035)
 - mcp-llms-txt-ai-readiness-auditor: https://github.com/toxicdreamsnederland/apify-mcp-llms-txt-auditor (PPE: domain-ai-readiness-audited $0.025)
+- cra-sbom-security-txt-auditor: https://github.com/toxicdreamsnederland/apify-cra-sbom-security-auditor (PPE: product-cra-audited $0.035)
 
 ## Fail-Closed RapidAPI Endpoints & MCP Servers
 - Remote MCP Hub: https://www.dynonode.com/mcp
@@ -28,3 +29,4 @@
 - https://stackverdict.dynonode.com/
 - https://shipwithcode.dynonode.com/
 - https://studio.dynonode.com/
+- https://craguard.dynonode.com/
