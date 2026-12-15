@@ -35,3 +35,16 @@
 - https://craguard.dynonode.com/
 - https://gdprcalc.dynonode.com/
 - https://specguard.dynonode.com/
+
+## Standalone Builder Platforms, FinOps & Digital Vault (Dec 2026)
+- TokenLedger LLM FinOps Calculator & Sponsor Slots: https://tokenledger.dynonode.com/ | https://tokenledger.dynonode.com/sponsor-slot.html
+- StackVerdict AI Developer Stack Comparator: https://stackverdict.dynonode.com/ | https://stackverdict.dynonode.com/featured-vendor.html
+- VoltTerra Remote Climate-Tech Engineering Jobs: https://voltterra.dynonode.com/ | https://voltterra.dynonode.com/post-job-fast.html
+- SupaLaunch Next.js 15 + Supabase SaaS Boilerplate: https://supalaunch.dynonode.com/ai-saas-boilerplate.html
+- Digital Vault (32 Instant-Download Engineering & AI Toolkits): https://supalaunch.dynonode.com/toolkits.html
+- VeriCart 4.75KB Shopify EU-Omnibus & Cart Timer Widget: https://vericart.dynonode.com/
+- AdStudio Brand-Locked 9:16 D2C Video Ad Studio: https://studio.dynonode.com/
+- ShipWithCode Weekly AI Engineering Digest: https://shipwithcode.dynonode.com/
+- BrandRadar Automated RDAP & Trademark Watch: https://radar.dynonode.com/
+- ChurnSentinel B2B SaaS Slack Churn Rescue: https://churnsentinel.dynonode.com/
+- Open LLM API Pricing Benchmark (JSON/CSV + CLI): https://github.com/toxicdreamsnederland/llm-api-pricing-finops-2026
