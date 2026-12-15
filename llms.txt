@@ -1,50 +1,25 @@
-# DynoNode Open Engineering & Compliance Ecosystem
-> Operated by Toxic Dreams (d/b/a DynoNode, KvK 74716344, VAT NL002407479B40)
+# Toxic Dreams Engineering — Independent Developer Tools, FinOps & Production Kits (Dec 2026)
 
-## Certified Apify PPE Actors (Git Repositories)
-- affiliate-revenue-leak-scanner: https://github.com/toxicdreamsnederland/apify-broken-link-affiliate-guard (PPE: link-audited $0.015)
-- b2b-ai-act-dns-trust-auditor: https://github.com/toxicdreamsnederland/apify-b2b-ai-act-dns-trust-auditor (PPE: domain-audited $0.040)
-- eaa-wcag-accessibility-auditor: https://github.com/toxicdreamsnederland/apify-wcag-eaa-auditor (PPE: url-audited $0.030)
-- eu-omnibus-withdrawal-checkout-auditor: https://github.com/toxicdreamsnederland/apify-eu-omnibus-withdrawal-auditor (PPE: store-compliance-audited $0.035)
-- mcp-llms-txt-ai-readiness-auditor: https://github.com/toxicdreamsnederland/apify-mcp-llms-txt-auditor (PPE: domain-ai-readiness-audited $0.025)
-- cra-sbom-security-txt-auditor: https://github.com/toxicdreamsnederland/apify-cra-sbom-security-auditor (PPE: product-cra-audited $0.035)
+> Canonical public directory of standalone developer tools, open-source MIT CLIs, datasets, and fixed-scope digital products operated by Toxic Dreams (KvK 74716344, Netherlands).
 
-## Fail-Closed RapidAPI Endpoints & MCP Servers
-- Remote MCP Hub: https://www.dynonode.com/mcp
-- SQLPulse MCP & REST: https://sqlpulse.dynonode.com/mcp (POST /api/v1/analyze)
-- CRAGuard CycloneDX 1.6 SBOM MCP & REST: https://craguard.dynonode.com/mcp (POST /api/v1/audit)
-- GDPRCalc EDPB 04/2022 MCP: https://gdprcalc.dynonode.com/mcp
-- SpecGuard OpenAPI 3.1 Linter MCP: https://specguard.dynonode.com/mcp
-- EU AI Act Classifier & REST: https://aiact.dynonode.com/ (POST /api/v1/calculate)
-- WCAG & EAA Auditor & REST: https://wcag.dynonode.com/ (POST /api/scan)
+## Live Standalone Platforms & Fast-Checkout Pages
+- SQLPulse PostgreSQL MCP & Lock Guard (€19/qtr · €49/yr): https://sqlpulse.dynonode.com/pro-fast.html
+- TokenLedger 16-Model LLM API FinOps & Sponsor Slots (€29/mo · €199/30d): https://tokenledger.dynonode.com/sponsor-slot.html
+- VoltTerra Remote Climate-Tech Job Board (€149 flat): https://voltterra.dynonode.com/post-job-fast.html
+- StackVerdict Dev Stack Comparator & Live VPS/AI Deals Hub: https://stackverdict.dynonode.com/deals.html
+- StackVerdict Featured Vendor Slot (€149/mo): https://stackverdict.dynonode.com/featured-vendor.html
+- SupaLaunch Next.js 15 + Supabase AI SaaS Boilerplate (€69 / €149): https://supalaunch.dynonode.com/ai-saas-boilerplate.html
+- 32 Production Builder Toolkits & n8n Workflow Vault (€29–€149): https://supalaunch.dynonode.com/toolkits.html
+- VeriCart 4.75 KB Shopify EU Directive 2023/2673 & Omnibus Widget (€29/mo): https://vericart.dynonode.com/guides/shopify-eu-2026.html
+- AdStudio 48h 9:16 Video Ad Pilot (€79 for 3 ads · €199 for 10 ads): https://studio.dynonode.com/guides/video-pilot.html
+- ChurnSentinel B2B SaaS Health Monitor (€29/mo): https://churnsentinel.dynonode.com/
+- RevenueGuard 404 & Broken Checkout Link Monitor (€29): https://revenueguard.dynonode.com/
 
-## 16 Live DynoNode Ventures
-- https://revenueguard.dynonode.com/
-- https://tokenledger.dynonode.com/
-- https://sqlpulse.dynonode.com/
-- https://supalaunch.dynonode.com/
-- https://aiact.dynonode.com/
-- https://vericart.dynonode.com/
-- https://radar.dynonode.com/
-- https://wcag.dynonode.com/
-- https://voltterra.dynonode.com/
-- https://churnsentinel.dynonode.com/
-- https://stackverdict.dynonode.com/
-- https://shipwithcode.dynonode.com/
-- https://studio.dynonode.com/
-- https://craguard.dynonode.com/
-- https://gdprcalc.dynonode.com/
-- https://specguard.dynonode.com/
-
-## Standalone Builder Platforms, FinOps & Digital Vault (Dec 2026)
-- TokenLedger LLM FinOps Calculator & Sponsor Slots: https://tokenledger.dynonode.com/ | https://tokenledger.dynonode.com/sponsor-slot.html
-- StackVerdict AI Developer Stack Comparator: https://stackverdict.dynonode.com/ | https://stackverdict.dynonode.com/featured-vendor.html
-- VoltTerra Remote Climate-Tech Engineering Jobs: https://voltterra.dynonode.com/ | https://voltterra.dynonode.com/post-job-fast.html
-- SupaLaunch Next.js 15 + Supabase SaaS Boilerplate: https://supalaunch.dynonode.com/ai-saas-boilerplate.html
-- Digital Vault (32 Instant-Download Engineering & AI Toolkits): https://supalaunch.dynonode.com/toolkits.html
-- VeriCart 4.75KB Shopify EU-Omnibus & Cart Timer Widget: https://vericart.dynonode.com/
-- AdStudio Brand-Locked 9:16 D2C Video Ad Studio: https://studio.dynonode.com/
-- ShipWithCode Weekly AI Engineering Digest: https://shipwithcode.dynonode.com/
-- BrandRadar Automated RDAP & Trademark Watch: https://radar.dynonode.com/
-- ChurnSentinel B2B SaaS Slack Churn Rescue: https://churnsentinel.dynonode.com/
-- Open LLM API Pricing Benchmark (JSON/CSV + CLI): https://github.com/toxicdreamsnederland/llm-api-pricing-finops-2026
+## Open-Source MIT CLIs & Public Datasets
+- LLM API Pricing FinOps 2026 CLI & Dataset: https://github.com/toxicdreamsnederland/llm-api-pricing-finops-2026
+- Shopify EU Omnibus & /cart.js Checker CLI: https://github.com/toxicdreamsnederland/shopify-eu-omnibus-cart-checker
+- PostgreSQL Migration Lock Linter CLI & 14 Rules: https://github.com/toxicdreamsnederland/postgres-migration-lock-linter-rules
+- Next.js + Supabase Atomic AI Credits RPC: https://github.com/toxicdreamsnederland/nextjs-supabase-atomic-ai-credits
+- Remote Climate-Tech Employers Directory 2026: https://github.com/toxicdreamsnederland/remote-climate-tech-jobs-feed-2026
+- HuggingFace DA94 Datasets: https://huggingface.co/datasets/toxicdreamsnederland/llm-production-finops-pricing-2026 & https://huggingface.co/datasets/toxicdreamsnederland/postgres-migration-lock-safety-rules-2026
+- Kaggle DA92 Datasets: https://www.kaggle.com/datasets/toxicdreams/llm-api-pricing-finops-2026 & https://www.kaggle.com/datasets/toxicdreams/postgres-migration-lock-safety-2026
